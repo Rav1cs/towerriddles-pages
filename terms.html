@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Use — [НАЗВАНИЕ_ИГРЫ]</title>
+  <meta name="description" content="Условия использования игры [НАЗВАНИЕ_ИГРЫ]">
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #edf1f7;
+      --muted: #aeb8c7;
+      --line: rgba(255,255,255,0.10);
+      --accent: #6ea8ff;
+      --accent-2: #8fd3ff;
+      --warn: #ffd480;
+      --shadow: 0 18px 50px rgba(0,0,0,0.28);
+      --radius: 18px;
+      --radius-sm: 12px;
+      --maxw: 860px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(110,168,255,0.16), transparent 32%),
+        linear-gradient(180deg, #0d1016 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent-2);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .wrap {
+      width: min(100%, var(--maxw));
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+    }
+
+    .topbar,
+    .card,
+    .footer {
+      background: rgba(23, 26, 33, 0.92);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .topbar {
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      flex: 0 0 auto;
+    }
+
+    .brand-text {
+      font-size: 0.95rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--line);
+      color: var(--text);
+    }
+
+    .nav a.active {
+      background: rgba(110,168,255,0.16);
+      border-color: rgba(110,168,255,0.35);
+    }
+
+    .hero {
+      padding: 26px 20px;
+      border-radius: var(--radius);
+      background:
+        linear-gradient(180deg, rgba(110,168,255,0.16), rgba(110,168,255,0.04)),
+        rgba(23, 26, 33, 0.92);
+      border: 1px solid rgba(110,168,255,0.22);
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.86rem;
+      color: var(--accent-2);
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 999px;
+      padding: 7px 12px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.85rem, 5vw, 2.7rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .chip {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .chip strong {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .card {
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child,
+    ul:last-child,
+    ol:last-child {
+      margin-bottom: 0;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    .note {
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 212, 128, 0.08);
+      border: 1px solid rgba(255, 212, 128, 0.20);
+    }
+
+    .footer {
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-top: 16px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .footer p + p {
+      margin-top: 8px;
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        padding: 14px 12px 28px;
+      }
+
+      .hero,
+      .card,
+      .footer {
+        padding: 18px 16px;
+      }
+
+      .meta {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar {
+        padding: 12px;
+      }
+
+      .nav {
+        width: 100%;
+      }
+
+      .nav a {
+        flex: 1 1 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="dot" aria-hidden="true"></span>
+        <div class="brand-text">[НАЗВАНИЕ_ИГРЫ] / [ИМЯ_РАЗРАБОТЧИКА]</div>
+      </div>
+      <nav class="nav" aria-label="Навигация по документам">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html" class="active" aria-current="page">Terms of Use</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Официальный документ</div>
+        <h1>Terms of Use / Условия использования</h1>
+        <p class="subtitle">
+          Эти условия описывают базовые правила использования игры <strong>[НАЗВАНИЕ_ИГРЫ]</strong>.
+        </p>
+
+        <div class="meta">
+          <div class="chip">
+            <strong>Игра</strong>
+            <span>[НАЗВАНИЕ_ИГРЫ]</span>
+          </div>
+          <div class="chip">
+            <strong>Разработчик</strong>
+            <span>[ИМЯ_РАЗРАБОТЧИКА]</span>
+          </div>
+          <div class="chip">
+            <strong>Контактный email</strong>
+            <span>[EMAIL]</span>
+          </div>
+          <div class="chip">
+            <strong>Дата вступления в силу</strong>
+            <span>[ДАТА]</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="grid">
+        <section class="card">
+          <h2>1. Принятие условий</h2>
+          <p>
+            Используя игру <strong>[НАЗВАНИЕ_ИГРЫ]</strong>, пользователь соглашается с этими условиями.
+            Если пользователь не согласен с ними, он должен прекратить использование игры.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>2. Кто предоставляет игру</h2>
+          <p>
+            Игра предоставляется разработчиком <strong>[ИМЯ_РАЗРАБОТЧИКА]</strong> для личного использования на совместимых устройствах Android.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>3. Право использования</h2>
+          <p>
+            Пользователю предоставляется ограниченное, неисключительное, отзывное право использовать игру в личных целях.
+            Это право не означает передачу прав собственности на игру, её код, графику, звук, тексты и другие материалы.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>4. Что нельзя делать</h2>
+          <ul>
+            <li>Использовать игру способом, который нарушает закон.</li>
+            <li>Пытаться вмешиваться в работу игры, сервисов, таблиц лидеров или сохранений нечестными способами.</li>
+            <li>Распространять, перепродавать, копировать или модифицировать материалы игры за пределами случаев, прямо разрешённых законом.</li>
+            <li>Пытаться получать несанкционированный доступ к данным, функциям или сервисам, связанным с игрой.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>5. Сохранения, достижения и онлайн-функции</h2>
+          <p>
+            Игра может сохранять прогресс локально на устройстве пользователя.
+          </p>
+          <p>
+            Если в конкретной версии игры используются сервисы Google Play Games, достижения, таблицы лидеров и облачные сохранения
+            могут зависеть от аккаунта Google пользователя и от правил соответствующих сервисов Google.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>6. Сторонние сервисы</h2>
+          <p>
+            Игра может использовать сервисы платформы Android, Google Play и Google Play Games. Работа таких сервисов регулируется
+            не только этими условиями, но и правилами соответствующих провайдеров.
+          </p>
+          <div class="note">
+            Перед публикацией стоит проверить, действительно ли релизная сборка использует Google Play Games,
+            чтобы этот раздел полностью соответствовал фактической конфигурации игры.
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>7. Доступность игры</h2>
+          <p>
+            Разработчик старается поддерживать игру в рабочем состоянии, но не гарантирует, что игра будет доступна непрерывно,
+            без ошибок и на всех устройствах без исключений.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>8. Ограничение ответственности</h2>
+          <p>
+            Игра предоставляется по принципу «как есть». В пределах, допустимых законом, разработчик не несёт ответственность
+            за косвенные убытки, потерю данных, потерю прогресса или невозможность использовать игру из-за технических ограничений,
+            ошибок устройства, проблем платформы или действий пользователя.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>9. Изменения игры и условий</h2>
+          <p>
+            Разработчик может обновлять игру и эти условия, если меняется функциональность, требования платформы или способ распространения.
+            Актуальная версия документа публикуется на этой странице.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>10. Контакты</h2>
+          <p>
+            По вопросам, связанным с использованием игры, можно написать на
+            <a href="mailto:[EMAIL]">[EMAIL]</a>.
+          </p>
+          <p>
+            Вопросы обработки данных описаны в документе <a href="privacy.html">Privacy Policy / Политика конфиденциальности</a>.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p><strong>[НАЗВАНИЕ_ИГРЫ]</strong> — публичная страница условий использования для размещения на GitHub Pages.</p>
+      <p>Перед публикацией замените плейсхолдеры: [ДАТА], [ИМЯ_РАЗРАБОТЧИКА], [EMAIL], [НАЗВАНИЕ_ИГРЫ].</p>
+    </footer>
+  </div>
+</body>
+</html>

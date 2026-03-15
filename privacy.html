@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — [НАЗВАНИЕ_ИГРЫ]</title>
+  <meta name="description" content="Политика конфиденциальности игры [НАЗВАНИЕ_ИГРЫ]">
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --card-2: #1d2230;
+      --text: #edf1f7;
+      --muted: #aeb8c7;
+      --line: rgba(255,255,255,0.10);
+      --accent: #6ea8ff;
+      --accent-2: #8fd3ff;
+      --ok: #80d39b;
+      --shadow: 0 18px 50px rgba(0,0,0,0.28);
+      --radius: 18px;
+      --radius-sm: 12px;
+      --maxw: 860px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(110,168,255,0.16), transparent 32%),
+        linear-gradient(180deg, #0d1016 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent-2);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .wrap {
+      width: min(100%, var(--maxw));
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+    }
+
+    .topbar,
+    .card,
+    .footer {
+      background: rgba(23, 26, 33, 0.92);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .topbar {
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      flex: 0 0 auto;
+    }
+
+    .brand-text {
+      font-size: 0.95rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--line);
+      color: var(--text);
+    }
+
+    .nav a.active {
+      background: rgba(110,168,255,0.16);
+      border-color: rgba(110,168,255,0.35);
+    }
+
+    .hero {
+      padding: 26px 20px;
+      border-radius: var(--radius);
+      background:
+        linear-gradient(180deg, rgba(110,168,255,0.16), rgba(110,168,255,0.04)),
+        rgba(23, 26, 33, 0.92);
+      border: 1px solid rgba(110,168,255,0.22);
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.86rem;
+      color: var(--accent-2);
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 999px;
+      padding: 7px 12px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.85rem, 5vw, 2.7rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .chip {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .chip strong {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .card {
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    p:last-child,
+    ul:last-child,
+    ol:last-child {
+      margin-bottom: 0;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 12px;
+      padding-left: 20px;
+      color: var(--text);
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    .note {
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(128, 211, 155, 0.08);
+      border: 1px solid rgba(128, 211, 155, 0.20);
+      color: var(--text);
+    }
+
+    .footer {
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-top: 16px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .footer p + p {
+      margin-top: 8px;
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        padding: 14px 12px 28px;
+      }
+
+      .hero,
+      .card,
+      .footer {
+        padding: 18px 16px;
+      }
+
+      .meta {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar {
+        padding: 12px;
+      }
+
+      .nav {
+        width: 100%;
+      }
+
+      .nav a {
+        flex: 1 1 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="dot" aria-hidden="true"></span>
+        <div class="brand-text">[НАЗВАНИЕ_ИГРЫ] / [ИМЯ_РАЗРАБОТЧИКА]</div>
+      </div>
+      <nav class="nav" aria-label="Навигация по документам">
+        <a href="privacy.html" class="active" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Официальный документ</div>
+        <h1>Privacy Policy / Политика конфиденциальности</h1>
+        <p class="subtitle">
+          Этот документ объясняет, какие данные используются в игре <strong>[НАЗВАНИЕ_ИГРЫ]</strong>,
+          для чего они нужны и как пользователь может управлять своими данными.
+        </p>
+
+        <div class="meta">
+          <div class="chip">
+            <strong>Игра</strong>
+            <span>[НАЗВАНИЕ_ИГРЫ]</span>
+          </div>
+          <div class="chip">
+            <strong>Разработчик</strong>
+            <span>[ИМЯ_РАЗРАБОТЧИКА]</span>
+          </div>
+          <div class="chip">
+            <strong>Контактный email</strong>
+            <span>[EMAIL]</span>
+          </div>
+          <div class="chip">
+            <strong>Дата вступления в силу</strong>
+            <span>[ДАТА]</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="grid">
+        <section class="card">
+          <h2>1. Общая информация</h2>
+          <p>
+            Игра <strong>[НАЗВАНИЕ_ИГРЫ]</strong> распространяется разработчиком <strong>[ИМЯ_РАЗРАБОТЧИКА]</strong>
+            для устройств Android. Игра не требует создания собственного аккаунта внутри приложения.
+          </p>
+          <p>
+            Основная часть игровых данных хранится локально на устройстве пользователя. Если в конкретной сборке
+            включена интеграция с сервисами Google Play Games, часть данных может обрабатываться через инфраструктуру Google
+            для работы достижений, таблиц лидеров и облачных сохранений.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>2. Какие данные могут использоваться</h2>
+          <ul>
+            <li><strong>Локальные игровые данные на устройстве:</strong> прогресс, настройки, результаты и другие данные, необходимые для работы игры.</li>
+            <li><strong>Данные поддержки:</strong> если пользователь пишет на email разработчика, разработчик получает адрес электронной почты и содержание сообщения.</li>
+            <li><strong>Данные Google Play Games — если функция включена:</strong> игровой профиль, достижения, записи в таблицах лидеров и данные облачных сохранений, которые используются соответствующими сервисами Google.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>3. Для чего используются данные</h2>
+          <ul>
+            <li>Чтобы игра корректно работала на устройстве.</li>
+            <li>Чтобы сохранять прогресс и настройки между игровыми сессиями.</li>
+            <li>Чтобы показывать достижения, таблицы лидеров и восстанавливать сохранения через Google Play Games, если эта функция используется.</li>
+            <li>Чтобы ответить пользователю по вопросам поддержки, если он сам написал разработчику.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>4. Передаются ли данные третьим лицам</h2>
+          <p>
+            Разработчик не продаёт и не сдаёт данные пользователей в аренду.
+          </p>
+          <p>
+            Локальные игровые данные обычно остаются на устройстве пользователя. Если игра использует Google Play Games,
+            соответствующие данные могут обрабатываться Google как частью работы достижений, таблиц лидеров и облачных сохранений.
+          </p>
+          <p>
+            Передача данных также может происходить, если это требуется по закону или необходимо для базовой работы платформенных сервисов,
+            которыми пользователь решил воспользоваться.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>5. Как хранятся данные</h2>
+          <ul>
+            <li><strong>Локальные сохранения:</strong> хранятся на устройстве пользователя, пока приложение установлено или пока пользователь сам не удалит данные приложения.</li>
+            <li><strong>Сообщения в поддержку:</strong> могут храниться столько, сколько нужно для обработки обращения и последующей переписки по тому же вопросу.</li>
+            <li><strong>Данные Google Play Games:</strong> если такая интеграция используется, хранение происходит в рамках сервисов Google по их правилам и техническим процессам.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>6. Как пользователь может удалить данные</h2>
+          <ul>
+            <li><strong>Локальные данные:</strong> пользователь может удалить игру или очистить данные приложения в настройках Android.</li>
+            <li><strong>Обращения в поддержку:</strong> пользователь может написать на <a href="mailto:[EMAIL]">[EMAIL]</a> с запросом на удаление данных, которые были переданы напрямую разработчику.</li>
+            <li><strong>Данные Google Play Games:</strong> если игра использует эти функции, управление такими данными может зависеть от инструментов Google Play Games и аккаунта Google пользователя.</li>
+          </ul>
+          <div class="note">
+            Перед публикацией стоит проверить, какие именно функции Google Play Games реально включены в релизной сборке,
+            и при необходимости уточнить этот раздел под фактическое поведение игры.
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>7. Безопасность данных</h2>
+          <p>
+            Разработчик старается использовать разумные технические и организационные меры для защиты данных, к которым у него есть доступ.
+            При этом ни один способ хранения и передачи данных не гарантирует абсолютную безопасность.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>8. Изменения этой политики</h2>
+          <p>
+            Эта Privacy Policy может обновляться, если изменится функциональность игры, способы обработки данных или требования платформы.
+            При обновлении на этой странице будет изменена дата документа.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>9. Контакты</h2>
+          <p>
+            По вопросам, связанным с этой политикой конфиденциальности, можно написать разработчику:
+            <a href="mailto:[EMAIL]">[EMAIL]</a>
+          </p>
+          <p>
+            Дополнительно см. <a href="terms.html">Terms of Use / Условия использования</a>.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p><strong>[НАЗВАНИЕ_ИГРЫ]</strong> — публичная страница политики конфиденциальности для размещения на GitHub Pages.</p>
+      <p>Перед публикацией замените плейсхолдеры: [ДАТА], [ИМЯ_РАЗРАБОТЧИКА], [EMAIL], [НАЗВАНИЕ_ИГРЫ].</p>
+    </footer>
+  </div>
+</body>
+</html>
